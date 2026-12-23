@@ -53,6 +53,7 @@ Reference managers to generate citations, BibTeX, and BibLaTeX files.
   editor to create new ones.
 - [citecheck](https://github.com/tobiasosDev/citecheck) - Command-line tool that matches BibTeX, RIS, and CSL-JSON references against Crossref and OpenAlex and flags retractions reported by Crossref.
 - [JabRef](https://www.jabref.org/) - Open source bibliography reference manager.
+- [Kinetix DOI to BibTeX & RIS Converter](https://kinetix.software/tools/bibtex-ris-from-doi) - Browser-only tool that converts DOIs into BibTeX entries and RIS records from Crossref metadata with no sign-up.
 - [ScholarRef](https://github.com/brodie-neuro/ScholarRef) - Convert citation styles
   (APA 7, Harvard, Vancouver) directly inside Word `.docx` files.
 - [Zotero](https://www.zotero.org/) - FOSS tool to collect, organize, cite, and
