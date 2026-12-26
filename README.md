@@ -141,6 +141,7 @@ Reusable minimalist examples.
 
 - [bookdown-demo](https://github.com/rstudio/bookdown-demo/#readme) - Minimal
    example of a book based on R Markdown and bookdown.
+- [BookTemplatesPro](https://www.booktemplatespro.com/) - LaTeX book templates for independent authors publishing print books (e.g. via KDP), modelled on trade-publisher typography.
 - [Eisvogel](https://github.com/Wandmalfarbe/pandoc-latex-template) - Clean academic pandoc LaTeX template.
 - [Template for writing a PhD thesis in
    Markdown](https://github.com/tompollard/phd_thesis_markdown#readme) - Clean
