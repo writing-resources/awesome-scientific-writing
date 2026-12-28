@@ -61,6 +61,7 @@ Reference managers to generate citations, BibTeX, and BibLaTeX files.
     BibTeX / BibLaTeX integration for Zotero.
   - [Zotero OCR](https://github.com/UB-Mannheim/zotero-ocr) - Plugin that makes scanned PDFs searchable using Tesseract OCR and Poppler.
 - [ZoteroBib](https://zbib.org/) - Online bibliography reference manager.
+- [VerifyCites](https://verifycites.com) - Free citation checker that verifies references actually exist (catches fabricated/AI-generated citations; 85% detection, 21% false positives on a third-party benchmark, stated openly). Also covers legal citations and BIA precedent decisions, volumes 1-30 full text.
 
 ## Illustrations
 
