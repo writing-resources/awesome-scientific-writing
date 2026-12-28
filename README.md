@@ -26,6 +26,7 @@ document**.
 
 ## Word Processors
 
+- [Beeblio](https://github.com/alharkan7/beeblio) - Open-source research workspace with literature search (OpenAlex, Crossref, PubMed), LaTeX and Markdown editing, Python data analysis, and Word DOCX export with Zotero and Mendeley citation fields.
 - [Marktext](https://github.com/marktext/marktext) - Markdown text editor.
 - [R Studio](https://github.com/rstudio/rstudio) - IDE for R.
   - [bookdown](https://github.com/rstudio/bookdown) - R package to facilitate writing books and long-form articles, reports with R Markdown :bookmark: :link:.
