@@ -51,6 +51,9 @@ Reference managers to generate citations, BibTeX, and BibLaTeX files.
 - [Citation Style Language (CSL) styles](https://editor.citationstyles.org/) - Crowdsourced
   repository with over 9000 free CSL citation styles and an online
   editor to create new ones.
+- [ConvertGB](https://www.convertgb.shop/en) - Free in-browser converter
+    between BibTeX, APA, DOI and arXiv inputs and APA, MLA, Chicago, Harvard,
+    IEEE and GB/T 7714 citation styles. No upload or account needed.
 - [citecheck](https://github.com/tobiasosDev/citecheck) - Command-line tool that matches BibTeX, RIS, and CSL-JSON references against Crossref and OpenAlex and flags retractions reported by Crossref.
 - [JabRef](https://www.jabref.org/) - Open source bibliography reference manager.
 - [ScholarRef](https://github.com/brodie-neuro/ScholarRef) - Convert citation styles
