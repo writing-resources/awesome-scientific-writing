@@ -96,6 +96,11 @@ Supplementary files and tools.
 - [nbconvert](https://nbconvert.readthedocs.io/en/latest/) - Convert Jupyter
   notebooks into `reveal.js` presentations, PDF, HTML, Markdown,
   reStructuredText and more.
+- [OmniDoc](https://omnidoc.top/) - Layout-preserving translator and converter for
+  scientific PDFs, native LaTeX (`.tex` / arXiv archives), Word, and Markdown
+  (with structured PDF-to-Markdown/JSON extraction and side-by-side bilingual
+  PDF export across 259 languages; Apache-2.0 layout/benchmark repos on
+  [GitHub](https://github.com/omnidocai/OmniDocStructBench)).
 - [pandoc](https://pandoc.org/MANUAL) - Haskell library for converting from
   one markup format to another, and a command-line tool that uses this
   library :bookmark: :link:.
